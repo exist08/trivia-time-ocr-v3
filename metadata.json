@@ -1,0 +1,7 @@
+{
+  "name": "FootyScan - Fast Trivia Scanner",
+  "description": "A high-performance football trivia scanner that uses AI to recognize questions from images and instantly provide answers from a specialized football dataset.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
